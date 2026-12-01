@@ -9,8 +9,8 @@
     <ItemGroup>
         <PackageReference Include="CouchDB.NET" Version="4.1.0" />
         <PackageReference Include="Dapper" Version="2.1.89" />
-        <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.13" />
-        <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.14" />
-        <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.14" />
+        <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.14" />
+        <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.0" />
+        <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.0" />
     </ItemGroup>
 </Project>
